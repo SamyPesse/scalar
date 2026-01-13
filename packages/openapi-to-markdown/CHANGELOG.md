@@ -1,5 +1,15 @@
 # @scalar/openapi-to-markdown
 
+## 0.3.18
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/oas-utils@0.6.15**
+
+- **@scalar/components@0.16.18**
+
 ## 0.3.17
 
 ### Patch Changes
